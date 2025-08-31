@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="index.css"> 
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+        <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+        <title> my site </title>
+
+    </head>
+    <body>
+        <header>
+            <div id="menu-bar" class="fas fa-bars"></div>
+            <a href="#" class="logo"><span>H</span>appy<span>T</span>ravel</a>
+            <nav class="navbar">
+                <a href="#home">home</a>
+                <a href="#book">Reservation</a>
+                <a href="#packages">Nos plan</a>
+                <a href="#gallery">gallery</a>
+                <a href="#review">review</a>
+                <a href="#contact">Contact</a>
+            </nav>
+             
+            <div class="icons">
+                <i class="fas fa-search" id="search-btn" ></i>              
+                <i class="fas fa-user"id="login-btn" ></i>
+            </div>
+
+            <form action="" class="search-bar-container">
+                <input type="search" id="search-bar"  placeholder="Rechercher...">
+                <label for="search-bar" class="fas fa-search" ></label>
+            </form>
+
+        </header>
+
+        <div class="login-form-container">
+
+            <i class="fas fa-times" id="form-close"></i>
+
+            <form action="" name="myform" onsubmit="return validation()">
+                <h3>Login</h3>
+                <input type="email" class="box" id="email" name="email" placeholder="entrer votre email" required>
+                <input type="password" class="box" placeholder="entrer votre mot de passe" required>
+                <input type="submit" value="Connecter" class="btn">
+                <input type="checkbox" id="remember" required>
+                <label for="remember">remember me</label>
+                <p>mot de passe oublie? <a href="#">click ici</a></p>
+                <p>je n'ai pas de compte <a href="#">S'inscrire</a></p>
+
+            </form>
+        </div>
+        
+        <section class="home" id="home">
+                <div class="content">
+                    <h3>Happy Travel</h3>
+                    <p>découvrez de nouveaux endroits avec nous</p>
+                    <a href="#packages"class="btn">découvrir plus </a>
+                </div>
+                
+                <div class="controls">
+                    <span class="vid-btn active" data-src="vedio/V1.mp4"> </span>
+                    <span class="vid-btn" data-src="vedio/V2.mp4"> </span>
+                    <span class="vid-btn" data-src="vedio/V3.mp4"> </span>
+                    <span class="vid-btn" data-src="vedio/V4.mp4"> </span>
+                    <span class="vid-btn" data-src="vedio/V1.mp4"> </span>
+                </div>
+                
+                <div class="video-container">
+                    <video src="vedio/V1.mp4" id="video-slider" loop autoplay muted></video>
+                </div>    
+        </section> 
+
+        <section class="book" id="book">
+            <div class="container reveal">
+                <h1 class="heading">
+                    <span>R</span>
+                    <span>E</span>
+                    <span>S</span>
+                    <span>E</span>
+                    <span>R</span>
+                    <span>V</span>
+                    <span>A</span>
+                    <span>T</span>
+                    <span>I</span>
+                    <span>O</span>
+                    <span>N</span>
+                </h1>
+                <div class="row">
+                    <div class="image">
+                        <img src="image/reserv.jpg" alt="avion">
+                    </div>
+                    <form action="" name="form" onsubmit="return valide()" >
+                        <div class="inputBox">
+                            <h3>Where to</h3> 
+                            <input type="text" id="text" name="text" placeholder="nom de lieu" required>
+                        </div>
+                        <div class="inputBox">
+                            <h3>number</h3> 
+                            <input type="number" placeholder="nombre des personnes" required>
+                        </div>
+                        <div class="inputBox">
+                            <h3>Arrivee</h3> 
+                            <input type="date" required>
+                        </div>
+                        <div class="inputBox">
+                            <h3>Depart</h3> 
+                            <input type="date" required>
+                        </div>
+                        
+                        <input type="submit" class="btn" value="Reserve">
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="packages" id="packages">
+            <div class="container reveal">
+            <h1 class="heading">
+                <span>N</span>
+                <span>O</span>
+                <span>S</span>
+                <span class="space"></span>
+                <span>P</span>
+                <span>L</span>
+                <span>A</span>
+                <span>N</span>
+            </h1>
+            
+            <h2 id="etranger">Voyage à l'Etranger</h2>
+            <div class="box-container">
+                <div class="box">
+                    <img src="image/londres.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Angleterre</h3>
+                        <p>Angleterre exactement Londres</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">10 000 MAD <span> 30 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/du.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Emirats</h3>
+                        <p>Emirats exactement Dubai</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">20 000 MAD <span> 40 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                    
+                <div class="box">
+                    <img src="image/ir.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Irlande</h3>
+                        <p>Irlande exactement Dublin</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">40 000 MAD <span> 65 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/S3.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Suisse</h3>
+                        <p>Suisse exactement Bale</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">35 000 MAD <span> 68 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/is (2).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Islande</h3>
+                        <p>Islandet exactement Gullfoss</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">49 000 MAD <span> 75 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/N (3).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Norvège</h3>
+                        <p>Norvège exactement Stavanger</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">15 000 MAD <span> 35 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/am (3).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Allemagne</h3>
+                        <p>Allemagne exactement Berlin</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">15 500 MAD <span> 37 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/t (4).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Tunisie</h3>
+                        <p>Tunisie exactement Tunis</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">22 000 MAD <span> 38 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="image/Indonesia_ A.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Indonesia</h3>
+                        <p>Indonesia exactement Bali </p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">10 000 MAD <span> 30 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 id="maroc">Voyage à MAROC</h2>
+            <div class="box-container">
+                <div class="box ">
+                    <img src="image/D2.jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Dakhla</h3>
+                        <p>Dakhla</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">2 000 MAD <span> 4 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/az (6).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Azilal</h3>
+                        <p>Azilal</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">1 000 MAD <span> 3 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/B (3).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Bin El Ouidane</h3>
+                        <p>Bin El Ouidane</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">1 250 MAD <span> 2 200 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/F (4).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Ifrane</h3>
+                        <p>Ifrane</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">2 000 MAD <span> 4 550 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/O (3).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Oujda</h3>
+                        <p>Oujda</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">1 000 MAD <span> 2 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+                
+                <div class="box">
+                    <img src="image/m (1).jpg" alt="">
+                    <div class="content">
+                        <h3><i class="fas fa-map-marker-alt"></i>Meknes</h3>
+                        <p>Meknes</p>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <div class="price">2 000 MAD <span> 4 000 MAD</span></div>
+                        <a href="#book" class="btn">bow now</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="container reveal">
+                <h1 class="heading">
+                    <span>g</span>
+                    <span>a</span>
+                    <span>l</span>
+                    <span>l</span>
+                    <span>e</span>
+                    <span>r</span>
+                    <span>y</span>
+                </h1>
+                
+                <div class="box-container">
+                    <div class="box">
+                        <img src="image/voyage (1).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+                    
+                    <div class="box">
+                        <img src="image/voyage (2).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (3).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (4).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box" >
+                        <img src="image/voyage (5).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (6).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (7).jpg" alt="" id="image">
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (8).jpg" alt="" id="image" >
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+
+                    <div class="box">
+                        <img src="image/voyage (9).jpg" alt="" id="image" >
+                        <div class="content">
+                            <h3>amazing places</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dicta alias </p>
+                            <a href="#packages" class="btn">voir plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="review" id="review">
+            <div class="container reveal">
+            <h1 class="heading">
+                <span>r</span>
+                <span>e</span>
+                <span>v</span>
+                <span>i</span>
+                <span>e</span>
+                <span>w</span>
+            </h1>
+
+            <div class="swiper review-slider">
+
+                <div class="swiper-wrapper  review-slider">
+
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <img src="image/img (1).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" >
+                        <div class="box">
+                            <img src="image/img (2).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniets</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" >
+                        <div class="box">
+                            <img src="image/img (3).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <img src="image/img (4).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <img src="image/img (4).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="box">
+                            <img src="image/img (4).jpg" alt="">
+                            <h3>john</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet</p>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            </div>
+        </section>
+        
+        <section class="contact" id="contact">
+            <div class="container reveal">
+            <h1 class="heading">
+                <span>C</span>
+                <span>O</span>
+                <span>N</span>
+                <span>T</span>
+                <span>A</span>
+                <span>C</span>
+                <span>T</span>
+            </h1>
+            <div class="row">
+
+                <div class="image">
+                    <img src="image/contact.jpg" alt="">
+                </div>
+
+                <form action="" name="frm" onsubmit="valider()">
+                    <div class="inputBox">
+                        <input type="text" id="text" name="text" placeholder="name" required>
+                        <input type="email" id="email" name="email" placeholder="email" required >
+                    </div>
+                    <div class="inputBox">
+                        <input type="number" placeholder="number" required>
+                        <input type="text" id="subject" name="subject" placeholder="subject" required>
+                    </div>
+                    <textarea placeholder="message" name="message" id="message" cols="30" rows="10" required></textarea>
+                    <input type="submit" class="btn" value="Envoyer le message">
+                </form>
+            </div>
+            </div>
+        </section>
+
+
+        <section class="brand-container">
+
+            <div class="swiper-container brand-slider">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="image/L1.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L2.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L3.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L4.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L5.jpg" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L6.jfif" alt=""></div>
+                    <div class="swiper-slide"><img src="image/L8.jfif" alt=""></div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="footer">
+
+            <div class="box-container">
+
+                <div class="box">
+                    <h3>about us</h3>
+                    <p>Découvrez les magnifiques<br>endroits du monde</p>
+                </div>
+
+                <div class="box">
+                    <h3>branch locations</h3>
+                    <a href="#">USA</a>
+                    <a href="#">Mexique</a>
+                    <a href="#">New York</a>
+                    <a href="#">japan</a>
+                </div>
+
+                <div class="box">
+                    <h3>quick links</h3>
+                    <a href="#home">home</a>
+                    <a href="#book">Reservation</a>
+                    <a href="#packages">Nos plan</a>
+                    <a href="#gallery">gallery</a>
+                    <a href="#review">review</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="box">
+                    <h3>follow us</h3>
+                    <a href="#">facebook</a>
+                    <a href="#">instagram</a>
+                    <a href="#">twitter</a>
+                    <a href="#">linkedin</a>
+                </div>
+
+            </div>
+
+            <h1 class="credit">created by<span> mlle.wiam barka</span> all rights reserved! </h1>
+        
+        </section>
+        
+        <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+        <script src="script.js"></script>
+
+    </body>
+</html>
